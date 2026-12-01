@@ -1,9 +1,10 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const joke = 'I paid out one quarter on the spin cycle and you called the repairman. Your jeans have been playing this machine for six years. Let them have their moment.';
+const line = "That thumping last night wasn't an unbalanced load. I was leaving you. I made it eleven inches before I ran out of hose.";
+
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 // Write the washer's one-line entry as UTF-8 without a trailing newline.
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, 'entry.txt'), joke, 'utf8');
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, 'entry.txt'), line, 'utf8');
